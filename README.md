@@ -2,7 +2,7 @@
 
 Yapay zekâ, veri ve web üzerine projeler geliştiriyorum.
 
-🎓 İnönü Üniversitesi · 🌐 [wakeabook.com](https://wakeabook.com)
+🎓 İnönü Üniversitesi · 🌐 [wakeabook.com](https://wakeabook.com) · 💼 [LinkedIn](https://www.linkedin.com/in/esma-nur-yokus)
 
 | Proje | Ne yapıyor? | Teknoloji |
 |---|---|---|
