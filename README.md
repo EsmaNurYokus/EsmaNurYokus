@@ -2,6 +2,8 @@
 
 Yapay zekâ, veri ve web üzerine projeler geliştiriyorum.
 
+🎓 İnönü Üniversitesi · 🌐 [wakeabook.com](https://wakeabook.com)
+
 | Proje | Ne yapıyor? | Teknoloji |
 |---|---|---|
 | [**barkod-tespiti**](https://github.com/EsmaNurYokus/barkod-tespiti) | Kameradan canlı barkod tespiti (test mAP50: 0,993) | Python, YOLO11 |
